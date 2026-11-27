@@ -10,7 +10,7 @@ public import Mathlib.Basic.SProd
 public import Mathlib.Data.Set.CoeSort
 public import Mathlib.Data.Subtype
 public import Mathlib.Order.Notation
-public import Mathlib.Tactic.CrossRefAttribute
+public meta import Mathlib.Tactic.CrossRefAttribute
 
 /-!
 # Basic definitions about sets

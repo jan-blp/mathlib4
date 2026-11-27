@@ -8,8 +8,8 @@ module
 public meta import Lean.PrettyPrinter.Delaborator.Builtins
 public meta import Mathlib.Lean.PrettyPrinter.Delaborator
 public meta import Qq
-public import Mathlib.Tactic.Simps
-public import Mathlib.Tactic.ToDual
+public meta import Mathlib.Tactic.Simps
+public meta import Mathlib.Tactic.ToDual
 
 /-!
 # Notation classes for lattice operations

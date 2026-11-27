@@ -9,7 +9,7 @@ public import Mathlib.Data.Int.Notation
 public import Mathlib.Logic.Equiv.Option
 public import Mathlib.Logic.Equiv.Sum
 public import Mathlib.Logic.Function.Conjugate
-public import Mathlib.Tactic.Lift
+public meta import Mathlib.Tactic.Lift
 
 set_option doc.verso true
 set_option doc.verso.suggestions false

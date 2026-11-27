@@ -6,8 +6,8 @@ Authors: Jeremy Avigad, Leonardo de Moura
 module
 
 public import Mathlib.Data.Set.Disjoint
-public import Mathlib.Tactic.GrindAttrs
-public import Mathlib.Tactic.Simproc.ExistsAndEq
+public meta import Mathlib.Tactic.GrindAttrs
+public meta import Mathlib.Tactic.Simproc.ExistsAndEq
 
 /-!
 # Lemmas about insertion, singleton, and pairs
